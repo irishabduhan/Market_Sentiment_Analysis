@@ -46,9 +46,10 @@ graph TD
 ## Component Responsibilities
 
 ### 1. Ingestion Pipeline (`src/backend/ingestion/`)
-- Interacts with public endpoints (NewsAPI, Reddit API, financial providers).
+- Interacts with public endpoints (Yahoo Finance, Google News RSS, etc.).
 - Handles API rate-limiting, error retries, and data validation.
 - Standardizes raw payloads before storing them.
+- **News Backfiller** (`backfill_news.py`): Performs day-by-day queries using custom search operators (`after:` and `before:`) to pull historical headlines for backtesting and correlation verification.
 
 ### 2. Processing Engine (`src/backend/processing/`)
 - Cleans and normalizes text (removes noise, handles tokenization).

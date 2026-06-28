@@ -51,6 +51,19 @@ To verify styling rules and automatically format files:
 ./scripts/lint.ps1
 ```
 
+### 4. Backfilling Historical News
+To run correlation analysis on a rich historical news dataset, you can backfill news articles for a ticker (e.g. `AAPL`) for the last `N` days:
+```powershell
+.\.venv\Scripts\python.exe src/backend/ingestion/backfill_news.py --ticker AAPL --days 30
+```
+
+### 5. Running the Streamlit Dashboard
+To launch the interactive visual dashboard and explore price-sentiment charts:
+```powershell
+.\.venv\Scripts\streamlit.exe run src/frontend/dashboard.py
+```
+This will start a local server and automatically open a web browser window pointing to `http://localhost:8501/`.
+
 ---
 
 ## Agentic Engineering Instructions
