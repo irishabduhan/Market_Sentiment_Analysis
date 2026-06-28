@@ -172,3 +172,9 @@ logs/
 *.log
 temp/
 tmp/
+mypy_out.txt
+
+# Databases
+data/*.db
+*.db
+
