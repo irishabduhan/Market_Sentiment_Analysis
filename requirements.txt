@@ -1,0 +1,20 @@
+# Data Ingestion and Manipulation
+requests>=2.32.0
+pandas>=2.2.0
+numpy>=2.0.0
+yfinance>=0.2.40
+
+# Natural Language Processing & Sentiment Analysis
+nltk>=3.8.0
+transformers>=4.41.0
+torch>=2.9.0
+
+# Testing, Linting & Code Quality
+pytest>=8.2.0
+black>=24.4.0
+flake8>=7.0.0
+mypy>=1.10.0
+
+# Visualization & Presentation Layer
+streamlit>=1.35.0
+plotly>=5.22.0
