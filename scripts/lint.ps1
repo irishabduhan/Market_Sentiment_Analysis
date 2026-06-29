@@ -47,7 +47,7 @@ if (Test-Path $flake8Path) {
 # 3. Type Check with Mypy
 if (Test-Path $mypyPath) {
     Write-Host "--- Running Mypy Static Type Checker ---" -ForegroundColor Yellow
-    & $mypyPath $srcPath
+    & $mypyPath $srcPath $testsPath
     if ($LASTEXITCODE -ne 0) {
         Write-Warning "Static type checks failed."
         $hasErrors = $true

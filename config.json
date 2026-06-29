@@ -1,0 +1,19 @@
+{
+    "ticker": "MGC=F",
+    "tickers": [
+        "INFY.NS",
+        "AAPL",
+        "RELIANCE.NS",
+        "MGC=F",
+        "^NSEI"
+    ],
+    "start_date": "2026-01-01",
+    "end_date": "2026-06-29",
+    "db_path": "C:\\Users\\risha\\Desktop\\Market_Sentiment_Analysis\\data\\verify_sentiment.db",
+    "sentiment_model": "distilroberta",
+    "models": {
+        "finbert": "ProsusAI/finbert",
+        "distilroberta": "mrm8488/distilroberta-finetuned-financial-news-sentiment-analysis"
+    },
+    "news_limit_per_day": 10
+}
